@@ -7,7 +7,7 @@
         "minBalance": 0
       },
       "status": "ok",
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "pending": null,
       "failures": 0,
       "provenBy": "59992016bd"
@@ -19,7 +19,7 @@
         "minBalance": 100
       },
       "status": "ok",
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "pending": null,
       "failures": 0,
       "provenBy": "2d9a95a77b"
@@ -31,9 +31,9 @@
         "minBalance": 100
       },
       "status": "ok",
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-06",
       "pending": null,
-      "failures": 1,
+      "failures": 0,
       "provenBy": "4e107d53d5"
     },
     "sbi": {
@@ -42,10 +42,10 @@
         "securityDeposit": 200,
         "minBalance": 100
       },
-      "status": "unverified",
-      "lastVerified": "2026-12-03",
+      "status": "ok",
+      "lastVerified": "2026-12-06",
       "pending": null,
-      "failures": 2,
+      "failures": 0,
       "provenBy": "a0fdde3e18"
     },
     "idfc": {
@@ -55,7 +55,7 @@
         "minBalance": 100
       },
       "status": "ok",
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "pending": null,
       "failures": 0,
       "provenBy": "cb71a32567"
@@ -67,7 +67,7 @@
         "minBalance": 150
       },
       "status": "ok",
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "pending": null,
       "failures": 0,
       "provenBy": "9f9b08ec2c"

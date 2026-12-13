@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-12",
+  "checkedOn": "2026-12-13",
   "sources": {
     "hdfc": {
       "url": "https://v.hdfc.bank.in/htdocs/common/fastag/feescharges.html",
@@ -60,7 +60,7 @@
       "ok": false,
       "method": "browser",
       "reason": "could not load: timed out",
-      "status": "ok"
+      "status": "unverified"
     },
     "idfc": {
       "url": "https://www.idfcfirst.bank.in/personal-banking/fastag/fees-and-charges",

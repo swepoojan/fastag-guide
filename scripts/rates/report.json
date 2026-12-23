@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-22",
+  "checkedOn": "2026-12-23",
   "sources": {
     "hdfc": {
       "url": "https://v.hdfc.bank.in/htdocs/common/fastag/feescharges.html",
@@ -41,8 +41,9 @@
     },
     "axis": {
       "url": "https://application.axis.bank.in/webforms/axis-support/sub-issues/Cards-fastag-applyforfastag-7.aspx",
-      "ok": true,
+      "ok": false,
       "method": "fetch",
+      "reason": "could not load: fetch failed",
       "found": {
         "issuanceFee": 100,
         "securityDeposit": 200,

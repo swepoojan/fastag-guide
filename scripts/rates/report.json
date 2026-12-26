@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-25",
+  "checkedOn": "2026-12-26",
   "sources": {
     "hdfc": {
       "url": "https://v.hdfc.bank.in/htdocs/common/fastag/feescharges.html",
@@ -41,15 +41,24 @@
     },
     "axis": {
       "url": "https://application.axis.bank.in/webforms/axis-support/sub-issues/Cards-fastag-applyforfastag-7.aspx",
-      "ok": false,
-      "method": "browser",
-      "reason": "could not load: timed out",
+      "ok": true,
+      "method": "fetch",
+      "found": {
+        "issuanceFee": 100,
+        "securityDeposit": 200,
+        "minBalance": 100
+      },
+      "snippets": {
+        "issuanceFee": "issuance fee of INR 100",
+        "securityDeposit": "security deposit of INR 200",
+        "minBalance": "Initial wallet top up / recharge of minimum INR 100"
+      },
       "status": "ok"
     },
     "sbi": {
       "url": "https://sbi.bank.in/web/personal-banking/digital/sbi-fastag",
       "ok": true,
-      "method": "browser",
+      "method": "fetch",
       "found": {
         "issuanceFee": 100,
         "securityDeposit": 200,
@@ -67,23 +76,22 @@
     },
     "idfc": {
       "url": "https://www.idfcfirst.bank.in/personal-banking/fastag/fees-and-charges",
-      "ok": false,
-      "method": "browser",
-      "reason": "missing securityDeposit: table header not found; minBalance: table header not found; issuanceFee: label not found",
-      "found": {},
-      "snippets": {},
-      "status": "ok",
-      "diagnostics": {
-        "textLength": 261,
-        "anchorAt": null,
-        "afterHeaders": [
-          null
-        ],
-        "vehicleRows": [],
-        "windows": [
-          "have permission to access \"http://www.idfcfirst.bank.in/personal-banking/fastag/fees-and-charges\" on this server. Reference #18.dcf63717.1798184487.17e8f303 | https://errors.edgesuite.net/18.dcf63717.1798184487.17e8f303 |"
-        ]
-      }
+      "ok": true,
+      "method": "fetch",
+      "found": {
+        "securityDeposit": 200,
+        "minBalance": 100,
+        "issuanceFee": 100
+      },
+      "snippets": {
+        "securityDeposit": "Car/Jeep/Van/Mini Light Commercial Vehicle | | 4 | | 200 | | 100",
+        "minBalance": "Car/Jeep/Van/Mini Light Commercial Vehicle | | 4 | | 200 | | 100",
+        "issuanceFee": "Joining Fee | | ₹100"
+      },
+      "tableExcerpts": [
+        "Tag Class | | Security Deposit | (₹) | | Minimum Balance/Initial Recharge | (₹) | | | Car/Jeep/Van/Mini Light Commercial Vehicle | | 4 | | 200 | | 100 | | | Light Commercial Vehicle | | 5 | | 0 | | 400 | | | Bus/Truck (3 axle) | | 6 | | 0 | | 600 | | | Bus/T"
+      ],
+      "status": "ok"
     },
     "airtel": {
       "url": "https://www.airtel.in/fastag-faq/",

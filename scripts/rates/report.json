@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-29",
+  "checkedOn": "2026-12-30",
   "sources": {
     "hdfc": {
       "url": "https://v.hdfc.bank.in/htdocs/common/fastag/feescharges.html",
@@ -44,12 +44,12 @@
       "ok": false,
       "method": "browser",
       "reason": "could not load: timed out",
-      "status": "ok"
+      "status": "unverified"
     },
     "sbi": {
       "url": "https://sbi.bank.in/web/personal-banking/digital/sbi-fastag",
       "ok": true,
-      "method": "browser",
+      "method": "fetch",
       "found": {
         "issuanceFee": 100,
         "securityDeposit": 200,
